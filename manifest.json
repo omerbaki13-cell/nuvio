@@ -1,24 +1,49 @@
 {
-  "id": "community.spacetoon.tr",
-  "version": "1.0.0",
-  "name": "Spacetoon Türkiye",
-  "description": "Spacetoon Türkiye canlı yayın",
-  "resources": [
-    "catalog",
-    "meta",
-    "stream"
-  ],
-  "types": [
-    "movie"
-  ],
-  "idPrefixes": [
-    "spacetoon"
-  ],
-  "catalogs": [
-    {
-      "type": "movie",
-      "id": "spacetoon",
-      "name": "Spacetoon TV"
-    }
-  ]
+ "id": "community.boncuk.tv",
+ "version": "1.1.0",
+ "name": "Boncuk TV",
+ "description": "Canlı TV kanalları",
+ "resources": [
+  "catalog",
+  "meta",
+  "stream"
+ ],
+ "types": [
+  "movie"
+ ],
+ "idPrefixes": [
+  "tv-"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "tv-ulusal",
+   "name": "TV • Ulusal"
+  },
+  {
+   "type": "movie",
+   "id": "tv-haber",
+   "name": "TV • Haber"
+  },
+  {
+   "type": "movie",
+   "id": "tv-spor",
+   "name": "TV • Spor"
+  },
+  {
+   "type": "movie",
+   "id": "tv-belgesel",
+   "name": "TV • Belgesel"
+  },
+  {
+   "type": "movie",
+   "id": "tv-cocuk",
+   "name": "TV • Çocuk"
+  },
+  {
+   "type": "movie",
+   "id": "tv-dualar",
+   "name": "TV • Dualar"
+  }
+ ]
 }
