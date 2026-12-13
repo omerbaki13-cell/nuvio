@@ -1,0 +1,12 @@
+{
+ "streams": [
+  {
+   "name": "Tarih TV",
+   "title": "Canlı",
+   "url": "http://65.108.239.207/tarihtv/index.m3u8",
+   "behaviorHints": {
+    "notWebReady": true
+   }
+  }
+ ]
+}

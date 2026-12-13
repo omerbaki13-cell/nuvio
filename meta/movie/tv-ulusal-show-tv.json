@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-show-tv",
+  "type": "movie",
+  "name": "Show TV",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Show%0ATV",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Show%0ATV",
+  "description": "Show TV canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

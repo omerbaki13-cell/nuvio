@@ -1,0 +1,12 @@
+{
+ "streams": [
+  {
+   "name": "İlke TV",
+   "title": "Canlı",
+   "url": "https://stream.ilketv.com.tr/hls/ilkecanli.m3u8",
+   "behaviorHints": {
+    "notWebReady": true
+   }
+  }
+ ]
+}

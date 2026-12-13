@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-beyaz-tv",
+  "type": "movie",
+  "name": "Beyaz TV",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Beyaz%0ATV",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Beyaz%0ATV",
+  "description": "Beyaz TV canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

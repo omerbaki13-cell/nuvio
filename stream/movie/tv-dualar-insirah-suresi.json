@@ -1,0 +1,12 @@
+{
+ "streams": [
+  {
+   "name": "İnşirah Suresi",
+   "title": "Canlı",
+   "url": "https://www.dropbox.com/scl/fi/xosqqknp68jj9rf8xp5iu/videoplayback.mp4?rlkey=x5fcskkf6omxyn1spl12lsqgj&st=i5uf2jzl&dl=1",
+   "behaviorHints": {
+    "notWebReady": true
+   }
+  }
+ ]
+}

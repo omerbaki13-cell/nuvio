@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-cocuk-spacetoon",
+  "type": "movie",
+  "name": "Spacetoon",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Spacetoon",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Spacetoon",
+  "description": "Spacetoon canlı yayın",
+  "genres": [
+   "ÇOCUK"
+  ]
+ }
+}

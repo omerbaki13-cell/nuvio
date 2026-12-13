@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-star-tv",
+  "type": "movie",
+  "name": "STAR TV",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=STAR%0ATV",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=STAR%0ATV",
+  "description": "STAR TV canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-spor-ekol-sport",
+  "type": "movie",
+  "name": "Ekol Sport",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Ekol%0ASport",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Ekol%0ASport",
+  "description": "Ekol Sport canlı yayın",
+  "genres": [
+   "SPOR"
+  ]
+ }
+}

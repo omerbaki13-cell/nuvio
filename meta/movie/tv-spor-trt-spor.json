@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-spor-trt-spor",
+  "type": "movie",
+  "name": "Trt Spor",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Trt%0ASpor",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Trt%0ASpor",
+  "description": "Trt Spor canlı yayın",
+  "genres": [
+   "SPOR"
+  ]
+ }
+}

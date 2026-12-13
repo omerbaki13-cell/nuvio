@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-spor-a-spor",
+  "type": "movie",
+  "name": "A Spor",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=A%0ASpor",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=A%0ASpor",
+  "description": "A Spor canlı yayın",
+  "genres": [
+   "SPOR"
+  ]
+ }
+}

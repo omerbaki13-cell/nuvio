@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-tv-360",
+  "type": "movie",
+  "name": "TV 360",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TV%0A360",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TV%0A360",
+  "description": "TV 360 canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

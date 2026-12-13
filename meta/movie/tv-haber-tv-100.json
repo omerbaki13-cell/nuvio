@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-tv-100",
+  "type": "movie",
+  "name": "TV 100",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TV%0A100",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TV%0A100",
+  "description": "TV 100 canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

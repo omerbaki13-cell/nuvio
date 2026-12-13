@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-ilke-tv",
+  "type": "movie",
+  "name": "İlke TV",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=%C4%B0lke%0ATV",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=%C4%B0lke%0ATV",
+  "description": "İlke TV canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

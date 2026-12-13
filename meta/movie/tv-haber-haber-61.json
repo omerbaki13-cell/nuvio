@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-haber-61",
+  "type": "movie",
+  "name": "Haber 61",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Haber%0A61",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Haber%0A61",
+  "description": "Haber 61 canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

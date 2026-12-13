@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-dmax",
+  "type": "movie",
+  "name": "DMAX",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=DMAX",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=DMAX",
+  "description": "DMAX canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

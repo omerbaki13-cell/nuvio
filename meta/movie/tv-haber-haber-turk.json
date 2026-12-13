@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-haber-turk",
+  "type": "movie",
+  "name": "Haber Turk",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Haber%0ATurk",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Haber%0ATurk",
+  "description": "Haber Turk canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

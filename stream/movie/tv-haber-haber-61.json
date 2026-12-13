@@ -1,0 +1,12 @@
+{
+ "streams": [
+  {
+   "name": "Haber 61",
+   "title": "Canlı",
+   "url": "https://cdn1-haber61tv.yayin.com.tr/haber61tv/haber61tv/playlist.m3u8",
+   "behaviorHints": {
+    "notWebReady": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-tgrt-haber",
+  "type": "movie",
+  "name": "TGRT HABER",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TGRT%0AHABER",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TGRT%0AHABER",
+  "description": "TGRT HABER canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

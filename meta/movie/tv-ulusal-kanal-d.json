@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-kanal-d",
+  "type": "movie",
+  "name": "Kanal D",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Kanal%0AD",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Kanal%0AD",
+  "description": "Kanal D canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-a2",
+  "type": "movie",
+  "name": "A2",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=A2",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=A2",
+  "description": "A2 canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

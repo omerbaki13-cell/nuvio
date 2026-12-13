@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-cnbc-e",
+  "type": "movie",
+  "name": "CNBC-E",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=CNBC-E",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=CNBC-E",
+  "description": "CNBC-E canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

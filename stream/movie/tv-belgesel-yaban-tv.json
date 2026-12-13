@@ -1,0 +1,12 @@
+{
+ "streams": [
+  {
+   "name": "Yaban TV",
+   "title": "Canlı",
+   "url": "https://trn03.tulix.tv/gt-yabantv/tracks-v1a1/mono.m3u8?token=0631e8753bcdf25bb2a5015db22ec082",
+   "behaviorHints": {
+    "notWebReady": true
+   }
+  }
+ ]
+}

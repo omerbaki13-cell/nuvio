@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-tv8-5",
+  "type": "movie",
+  "name": "TV8.5",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TV8.5",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TV8.5",
+  "description": "TV8.5 canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-sozcu-tv-hd",
+  "type": "movie",
+  "name": "Sözcü Tv HD",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=S%C3%B6zc%C3%BC%0ATv%0AHD",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=S%C3%B6zc%C3%BC%0ATv%0AHD",
+  "description": "Sözcü Tv HD canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

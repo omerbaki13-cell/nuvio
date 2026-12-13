@@ -1,0 +1,12 @@
+{
+ "streams": [
+  {
+   "name": "TV 100",
+   "title": "Canlı",
+   "url": "https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8",
+   "behaviorHints": {
+    "notWebReady": true
+   }
+  }
+ ]
+}

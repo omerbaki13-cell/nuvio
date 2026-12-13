@@ -1,0 +1,220 @@
+{
+ "metas": [
+  {
+   "id": "tv-ulusal-trt-1",
+   "type": "movie",
+   "name": "TRT 1",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0A1",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0A1",
+   "description": "TRT 1 canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-show-tv",
+   "type": "movie",
+   "name": "Show TV",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Show%0ATV",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Show%0ATV",
+   "description": "Show TV canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-star-tv",
+   "type": "movie",
+   "name": "STAR TV",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=STAR%0ATV",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=STAR%0ATV",
+   "description": "STAR TV canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-kanal-d",
+   "type": "movie",
+   "name": "Kanal D",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Kanal%0AD",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Kanal%0AD",
+   "description": "Kanal D canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-euro-d",
+   "type": "movie",
+   "name": "Euro D",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Euro%0AD",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Euro%0AD",
+   "description": "Euro D canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-now-tv",
+   "type": "movie",
+   "name": "Now Tv",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Now%0ATv",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Now%0ATv",
+   "description": "Now Tv canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-atv",
+   "type": "movie",
+   "name": "Atv",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Atv",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Atv",
+   "description": "Atv canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-tv8",
+   "type": "movie",
+   "name": "TV8",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TV8",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TV8",
+   "description": "TV8 canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-tv8-5",
+   "type": "movie",
+   "name": "TV8.5",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TV8.5",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TV8.5",
+   "description": "TV8.5 canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-tv-360",
+   "type": "movie",
+   "name": "TV 360",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TV%0A360",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TV%0A360",
+   "description": "TV 360 canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-kanal-7",
+   "type": "movie",
+   "name": "Kanal 7",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Kanal%0A7",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Kanal%0A7",
+   "description": "Kanal 7 canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-dmax",
+   "type": "movie",
+   "name": "DMAX",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=DMAX",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=DMAX",
+   "description": "DMAX canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-a2",
+   "type": "movie",
+   "name": "A2",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=A2",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=A2",
+   "description": "A2 canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-trt-kurdi",
+   "type": "movie",
+   "name": "TRT Kurdi",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AKurdi",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AKurdi",
+   "description": "TRT Kurdi canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-trt-avaz",
+   "type": "movie",
+   "name": "TRT Avaz",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AAvaz",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AAvaz",
+   "description": "TRT Avaz canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-trt-turk",
+   "type": "movie",
+   "name": "TRT Türk",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AT%C3%BCrk",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AT%C3%BCrk",
+   "description": "TRT Türk canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-beyaz-tv",
+   "type": "movie",
+   "name": "Beyaz TV",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Beyaz%0ATV",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Beyaz%0ATV",
+   "description": "Beyaz TV canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  },
+  {
+   "id": "tv-ulusal-teve2",
+   "type": "movie",
+   "name": "teve2",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=teve2",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=teve2",
+   "description": "teve2 canlı yayın",
+   "genres": [
+    "ULUSAL"
+   ]
+  }
+ ]
+}

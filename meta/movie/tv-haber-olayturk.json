@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-olayturk",
+  "type": "movie",
+  "name": "OlayTurk",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=OlayTurk",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=OlayTurk",
+  "description": "OlayTurk canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

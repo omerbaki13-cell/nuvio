@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-cocuk-disney-junior",
+  "type": "movie",
+  "name": "Disney Junior",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Disney%0AJunior",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Disney%0AJunior",
+  "description": "Disney Junior canlı yayın",
+  "genres": [
+   "ÇOCUK"
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "streams": [
+  {
+   "name": "Nat Geo Wild",
+   "title": "Canlı",
+   "url": "https://saran-live.ercdn.net/natgeowild/index.m3u8",
+   "behaviorHints": {
+    "notWebReady": true
+   }
+  }
+ ]
+}

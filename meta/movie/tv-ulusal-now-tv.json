@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-now-tv",
+  "type": "movie",
+  "name": "Now Tv",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Now%0ATv",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Now%0ATv",
+  "description": "Now Tv canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

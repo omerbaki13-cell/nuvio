@@ -1,0 +1,12 @@
+{
+ "streams": [
+  {
+   "name": "STAR TV",
+   "title": "Canlı",
+   "url": "https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8c0avobi0j06&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3",
+   "behaviorHints": {
+    "notWebReady": true
+   }
+  }
+ ]
+}

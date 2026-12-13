@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-ntv",
+  "type": "movie",
+  "name": "NTV",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=NTV",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=NTV",
+  "description": "NTV canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

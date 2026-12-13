@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-cocuk-minika-go",
+  "type": "movie",
+  "name": "Minika GO",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Minika%0AGO",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Minika%0AGO",
+  "description": "Minika GO canlı yayın",
+  "genres": [
+   "ÇOCUK"
+  ]
+ }
+}

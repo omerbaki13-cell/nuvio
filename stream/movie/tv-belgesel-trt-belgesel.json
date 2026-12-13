@@ -1,0 +1,12 @@
+{
+ "streams": [
+  {
+   "name": "TRT Belgesel",
+   "title": "Canlı",
+   "url": "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
+   "behaviorHints": {
+    "notWebReady": true
+   }
+  }
+ ]
+}

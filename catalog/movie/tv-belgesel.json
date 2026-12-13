@@ -1,0 +1,88 @@
+{
+ "metas": [
+  {
+   "id": "tv-belgesel-tarih-tv",
+   "type": "movie",
+   "name": "Tarih TV",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Tarih%0ATV",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Tarih%0ATV",
+   "description": "Tarih TV canlı yayın",
+   "genres": [
+    "BELGESEL"
+   ]
+  },
+  {
+   "id": "tv-belgesel-nat-geo-wild",
+   "type": "movie",
+   "name": "Nat Geo Wild",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Nat%0AGeo%0AWild",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Nat%0AGeo%0AWild",
+   "description": "Nat Geo Wild canlı yayın",
+   "genres": [
+    "BELGESEL"
+   ]
+  },
+  {
+   "id": "tv-belgesel-nat-geo",
+   "type": "movie",
+   "name": "Nat Geo",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Nat%0AGeo",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Nat%0AGeo",
+   "description": "Nat Geo canlı yayın",
+   "genres": [
+    "BELGESEL"
+   ]
+  },
+  {
+   "id": "tv-belgesel-tgrt-belgesel",
+   "type": "movie",
+   "name": "TGRT Belgesel",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TGRT%0ABelgesel",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TGRT%0ABelgesel",
+   "description": "TGRT Belgesel canlı yayın",
+   "genres": [
+    "BELGESEL"
+   ]
+  },
+  {
+   "id": "tv-belgesel-trt-belgesel",
+   "type": "movie",
+   "name": "TRT Belgesel",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0ABelgesel",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0ABelgesel",
+   "description": "TRT Belgesel canlı yayın",
+   "genres": [
+    "BELGESEL"
+   ]
+  },
+  {
+   "id": "tv-belgesel-trt-genc",
+   "type": "movie",
+   "name": "TRT GENÇ",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AGEN%C3%87",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AGEN%C3%87",
+   "description": "TRT GENÇ canlı yayın",
+   "genres": [
+    "BELGESEL"
+   ]
+  },
+  {
+   "id": "tv-belgesel-yaban-tv",
+   "type": "movie",
+   "name": "Yaban TV",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Yaban%0ATV",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Yaban%0ATV",
+   "description": "Yaban TV canlı yayın",
+   "genres": [
+    "BELGESEL"
+   ]
+  }
+ ]
+}

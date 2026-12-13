@@ -1,0 +1,76 @@
+{
+ "metas": [
+  {
+   "id": "tv-spor-a-spor",
+   "type": "movie",
+   "name": "A Spor",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=A%0ASpor",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=A%0ASpor",
+   "description": "A Spor canlı yayın",
+   "genres": [
+    "SPOR"
+   ]
+  },
+  {
+   "id": "tv-spor-ht-spor",
+   "type": "movie",
+   "name": "Ht Spor",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Ht%0ASpor",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Ht%0ASpor",
+   "description": "Ht Spor canlı yayın",
+   "genres": [
+    "SPOR"
+   ]
+  },
+  {
+   "id": "tv-spor-trt-spor",
+   "type": "movie",
+   "name": "Trt Spor",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Trt%0ASpor",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Trt%0ASpor",
+   "description": "Trt Spor canlı yayın",
+   "genres": [
+    "SPOR"
+   ]
+  },
+  {
+   "id": "tv-spor-ekol-sport",
+   "type": "movie",
+   "name": "Ekol Sport",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Ekol%0ASport",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Ekol%0ASport",
+   "description": "Ekol Sport canlı yayın",
+   "genres": [
+    "SPOR"
+   ]
+  },
+  {
+   "id": "tv-spor-trace-sports",
+   "type": "movie",
+   "name": "Trace Sports",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Trace%0ASports",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Trace%0ASports",
+   "description": "Trace Sports canlı yayın",
+   "genres": [
+    "SPOR"
+   ]
+  },
+  {
+   "id": "tv-spor-fbtv",
+   "type": "movie",
+   "name": "FBTV",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=FBTV",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=FBTV",
+   "description": "FBTV canlı yayın",
+   "genres": [
+    "SPOR"
+   ]
+  }
+ ]
+}

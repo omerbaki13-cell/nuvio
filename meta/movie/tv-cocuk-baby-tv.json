@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-cocuk-baby-tv",
+  "type": "movie",
+  "name": "Baby TV",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Baby%0ATV",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Baby%0ATV",
+  "description": "Baby TV canlı yayın",
+  "genres": [
+   "ÇOCUK"
+  ]
+ }
+}

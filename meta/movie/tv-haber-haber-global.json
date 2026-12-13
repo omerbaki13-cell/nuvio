@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-haber-global",
+  "type": "movie",
+  "name": "Haber Global",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Haber%0AGlobal",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Haber%0AGlobal",
+  "description": "Haber Global canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

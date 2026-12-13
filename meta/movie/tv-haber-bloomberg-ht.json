@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-bloomberg-ht",
+  "type": "movie",
+  "name": "Bloomberg HT",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Bloomberg%0AHT",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Bloomberg%0AHT",
+  "description": "Bloomberg HT canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

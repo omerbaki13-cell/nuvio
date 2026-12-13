@@ -1,0 +1,12 @@
+{
+ "streams": [
+  {
+   "name": "Sözcü Tv HD",
+   "title": "Canlı",
+   "url": "https://xbyte.alwaysdata.net/yt/sozcutelevizyonu.m3u8",
+   "behaviorHints": {
+    "notWebReady": true
+   }
+  }
+ ]
+}

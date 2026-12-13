@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-spor-ht-spor",
+  "type": "movie",
+  "name": "Ht Spor",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Ht%0ASpor",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Ht%0ASpor",
+  "description": "Ht Spor canlı yayın",
+  "genres": [
+   "SPOR"
+  ]
+ }
+}

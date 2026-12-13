@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-trt-avaz",
+  "type": "movie",
+  "name": "TRT Avaz",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AAvaz",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AAvaz",
+  "description": "TRT Avaz canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

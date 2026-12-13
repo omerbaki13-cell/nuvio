@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-belgesel-tgrt-belgesel",
+  "type": "movie",
+  "name": "TGRT Belgesel",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TGRT%0ABelgesel",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TGRT%0ABelgesel",
+  "description": "TGRT Belgesel canlı yayın",
+  "genres": [
+   "BELGESEL"
+  ]
+ }
+}

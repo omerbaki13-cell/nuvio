@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-belgesel-nat-geo-wild",
+  "type": "movie",
+  "name": "Nat Geo Wild",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Nat%0AGeo%0AWild",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Nat%0AGeo%0AWild",
+  "description": "Nat Geo Wild canlı yayın",
+  "genres": [
+   "BELGESEL"
+  ]
+ }
+}

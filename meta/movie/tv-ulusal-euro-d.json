@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-euro-d",
+  "type": "movie",
+  "name": "Euro D",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Euro%0AD",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Euro%0AD",
+  "description": "Euro D canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-belgesel-tarih-tv",
+  "type": "movie",
+  "name": "Tarih TV",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Tarih%0ATV",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Tarih%0ATV",
+  "description": "Tarih TV canlı yayın",
+  "genres": [
+   "BELGESEL"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-kanal-7",
+  "type": "movie",
+  "name": "Kanal 7",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Kanal%0A7",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Kanal%0A7",
+  "description": "Kanal 7 canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

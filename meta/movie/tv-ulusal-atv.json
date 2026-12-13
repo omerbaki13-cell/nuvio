@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-atv",
+  "type": "movie",
+  "name": "Atv",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Atv",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Atv",
+  "description": "Atv canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

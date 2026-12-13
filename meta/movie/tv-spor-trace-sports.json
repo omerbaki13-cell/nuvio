@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-spor-trace-sports",
+  "type": "movie",
+  "name": "Trace Sports",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Trace%0ASports",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Trace%0ASports",
+  "description": "Trace Sports canlı yayın",
+  "genres": [
+   "SPOR"
+  ]
+ }
+}

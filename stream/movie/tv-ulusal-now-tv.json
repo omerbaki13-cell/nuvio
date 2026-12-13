@@ -1,0 +1,12 @@
+{
+ "streams": [
+  {
+   "name": "Now Tv",
+   "title": "Canlı",
+   "url": "http://80.253.255.35:8000/play/a05q",
+   "behaviorHints": {
+    "notWebReady": true
+   }
+  }
+ ]
+}

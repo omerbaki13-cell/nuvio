@@ -1,0 +1,196 @@
+{
+ "metas": [
+  {
+   "id": "tv-haber-trt-haber",
+   "type": "movie",
+   "name": "TRT Haber",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AHaber",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AHaber",
+   "description": "TRT Haber canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-haber-turk",
+   "type": "movie",
+   "name": "Haber Turk",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Haber%0ATurk",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Haber%0ATurk",
+   "description": "Haber Turk canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-ulke-tv",
+   "type": "movie",
+   "name": "Ülke TV",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=%C3%9Clke%0ATV",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=%C3%9Clke%0ATV",
+   "description": "Ülke TV canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-tgrt-haber",
+   "type": "movie",
+   "name": "TGRT HABER",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TGRT%0AHABER",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TGRT%0AHABER",
+   "description": "TGRT HABER canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-ntv",
+   "type": "movie",
+   "name": "NTV",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=NTV",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=NTV",
+   "description": "NTV canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-estv",
+   "type": "movie",
+   "name": "ESTV",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=ESTV",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=ESTV",
+   "description": "ESTV canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-halk-tv",
+   "type": "movie",
+   "name": "Halk TV",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Halk%0ATV",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Halk%0ATV",
+   "description": "Halk TV canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-bloomberg-ht",
+   "type": "movie",
+   "name": "Bloomberg HT",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Bloomberg%0AHT",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Bloomberg%0AHT",
+   "description": "Bloomberg HT canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-cnbc-e",
+   "type": "movie",
+   "name": "CNBC-E",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=CNBC-E",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=CNBC-E",
+   "description": "CNBC-E canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-cnn-turk",
+   "type": "movie",
+   "name": "Cnn Türk",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Cnn%0AT%C3%BCrk",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Cnn%0AT%C3%BCrk",
+   "description": "Cnn Türk canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-olayturk",
+   "type": "movie",
+   "name": "OlayTurk",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=OlayTurk",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=OlayTurk",
+   "description": "OlayTurk canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-haber-global",
+   "type": "movie",
+   "name": "Haber Global",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Haber%0AGlobal",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Haber%0AGlobal",
+   "description": "Haber Global canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-ilke-tv",
+   "type": "movie",
+   "name": "İlke TV",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=%C4%B0lke%0ATV",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=%C4%B0lke%0ATV",
+   "description": "İlke TV canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-sozcu-tv-hd",
+   "type": "movie",
+   "name": "Sözcü Tv HD",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=S%C3%B6zc%C3%BC%0ATv%0AHD",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=S%C3%B6zc%C3%BC%0ATv%0AHD",
+   "description": "Sözcü Tv HD canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-haber-61",
+   "type": "movie",
+   "name": "Haber 61",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Haber%0A61",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Haber%0A61",
+   "description": "Haber 61 canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  },
+  {
+   "id": "tv-haber-tv-100",
+   "type": "movie",
+   "name": "TV 100",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TV%0A100",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TV%0A100",
+   "description": "TV 100 canlı yayın",
+   "genres": [
+    "HABER"
+   ]
+  }
+ ]
+}

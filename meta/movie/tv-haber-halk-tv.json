@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-halk-tv",
+  "type": "movie",
+  "name": "Halk TV",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Halk%0ATV",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Halk%0ATV",
+  "description": "Halk TV canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

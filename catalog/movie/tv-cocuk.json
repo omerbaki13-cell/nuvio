@@ -1,0 +1,100 @@
+{
+ "metas": [
+  {
+   "id": "tv-cocuk-trt-cocuk",
+   "type": "movie",
+   "name": "TRT Çocuk",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0A%C3%87ocuk",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0A%C3%87ocuk",
+   "description": "TRT Çocuk canlı yayın",
+   "genres": [
+    "ÇOCUK"
+   ]
+  },
+  {
+   "id": "tv-cocuk-trt-diyanet-cocuk",
+   "type": "movie",
+   "name": "TRT Diyanet Çocuk",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0ADiyanet%0A%C3%87ocuk",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0ADiyanet%0A%C3%87ocuk",
+   "description": "TRT Diyanet Çocuk canlı yayın",
+   "genres": [
+    "ÇOCUK"
+   ]
+  },
+  {
+   "id": "tv-cocuk-minika-go",
+   "type": "movie",
+   "name": "Minika GO",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Minika%0AGO",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Minika%0AGO",
+   "description": "Minika GO canlı yayın",
+   "genres": [
+    "ÇOCUK"
+   ]
+  },
+  {
+   "id": "tv-cocuk-spacetoon",
+   "type": "movie",
+   "name": "Spacetoon",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Spacetoon",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Spacetoon",
+   "description": "Spacetoon canlı yayın",
+   "genres": [
+    "ÇOCUK"
+   ]
+  },
+  {
+   "id": "tv-cocuk-minika-cocuk",
+   "type": "movie",
+   "name": "Minika Cocuk",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Minika%0ACocuk",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Minika%0ACocuk",
+   "description": "Minika Cocuk canlı yayın",
+   "genres": [
+    "ÇOCUK"
+   ]
+  },
+  {
+   "id": "tv-cocuk-zarok-tv",
+   "type": "movie",
+   "name": "Zarok Tv",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Zarok%0ATv",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Zarok%0ATv",
+   "description": "Zarok Tv canlı yayın",
+   "genres": [
+    "ÇOCUK"
+   ]
+  },
+  {
+   "id": "tv-cocuk-disney-junior",
+   "type": "movie",
+   "name": "Disney Junior",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Disney%0AJunior",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Disney%0AJunior",
+   "description": "Disney Junior canlı yayın",
+   "genres": [
+    "ÇOCUK"
+   ]
+  },
+  {
+   "id": "tv-cocuk-baby-tv",
+   "type": "movie",
+   "name": "Baby TV",
+   "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Baby%0ATV",
+   "posterShape": "landscape",
+   "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Baby%0ATV",
+   "description": "Baby TV canlı yayın",
+   "genres": [
+    "ÇOCUK"
+   ]
+  }
+ ]
+}

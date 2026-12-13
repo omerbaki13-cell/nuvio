@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-cocuk-minika-cocuk",
+  "type": "movie",
+  "name": "Minika Cocuk",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Minika%0ACocuk",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Minika%0ACocuk",
+  "description": "Minika Cocuk canlı yayın",
+  "genres": [
+   "ÇOCUK"
+  ]
+ }
+}

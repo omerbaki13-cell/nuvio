@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-cocuk-zarok-tv",
+  "type": "movie",
+  "name": "Zarok Tv",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Zarok%0ATv",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Zarok%0ATv",
+  "description": "Zarok Tv canlı yayın",
+  "genres": [
+   "ÇOCUK"
+  ]
+ }
+}

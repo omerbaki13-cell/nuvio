@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-trt-turk",
+  "type": "movie",
+  "name": "TRT Türk",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AT%C3%BCrk",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AT%C3%BCrk",
+  "description": "TRT Türk canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

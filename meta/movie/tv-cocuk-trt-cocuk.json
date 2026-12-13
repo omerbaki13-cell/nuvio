@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-cocuk-trt-cocuk",
+  "type": "movie",
+  "name": "TRT Çocuk",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0A%C3%87ocuk",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0A%C3%87ocuk",
+  "description": "TRT Çocuk canlı yayın",
+  "genres": [
+   "ÇOCUK"
+  ]
+ }
+}

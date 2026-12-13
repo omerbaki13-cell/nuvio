@@ -1,0 +1,12 @@
+{
+ "streams": [
+  {
+   "name": "Disney Junior",
+   "title": "Canlı",
+   "url": "https://saran-live.ercdn.net/disneyjunior/index.m3u",
+   "behaviorHints": {
+    "notWebReady": true
+   }
+  }
+ ]
+}

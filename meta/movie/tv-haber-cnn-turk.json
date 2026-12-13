@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-cnn-turk",
+  "type": "movie",
+  "name": "Cnn Türk",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=Cnn%0AT%C3%BCrk",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=Cnn%0AT%C3%BCrk",
+  "description": "Cnn Türk canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

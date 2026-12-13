@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-teve2",
+  "type": "movie",
+  "name": "teve2",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=teve2",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=teve2",
+  "description": "teve2 canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-ulusal-trt-kurdi",
+  "type": "movie",
+  "name": "TRT Kurdi",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AKurdi",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AKurdi",
+  "description": "TRT Kurdi canlı yayın",
+  "genres": [
+   "ULUSAL"
+  ]
+ }
+}

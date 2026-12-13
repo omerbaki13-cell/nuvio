@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-estv",
+  "type": "movie",
+  "name": "ESTV",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=ESTV",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=ESTV",
+  "description": "ESTV canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

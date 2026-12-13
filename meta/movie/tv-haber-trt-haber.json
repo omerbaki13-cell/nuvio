@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-haber-trt-haber",
+  "type": "movie",
+  "name": "TRT Haber",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AHaber",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AHaber",
+  "description": "TRT Haber canlı yayın",
+  "genres": [
+   "HABER"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-spor-fbtv",
+  "type": "movie",
+  "name": "FBTV",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=FBTV",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=FBTV",
+  "description": "FBTV canlı yayın",
+  "genres": [
+   "SPOR"
+  ]
+ }
+}

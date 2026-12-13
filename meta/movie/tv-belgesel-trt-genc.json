@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tv-belgesel-trt-genc",
+  "type": "movie",
+  "name": "TRT GENÇ",
+  "poster": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AGEN%C3%87",
+  "posterShape": "landscape",
+  "background": "https://placehold.co/640x360/1e145a/ffd200/png?text=TRT%0AGEN%C3%87",
+  "description": "TRT GENÇ canlı yayın",
+  "genres": [
+   "BELGESEL"
+  ]
+ }
+}
