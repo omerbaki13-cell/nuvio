@@ -1,0 +1,24 @@
+{
+  "id": "community.spacetoon.tr",
+  "version": "1.0.0",
+  "name": "Spacetoon Türkiye",
+  "description": "Spacetoon Türkiye canlı yayın",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "spacetoon"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "spacetoon",
+      "name": "Spacetoon TV"
+    }
+  ]
+}
